@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <div class="logo-section">
+
+            <img src="l.png" alt="Logo">
+
+            <h1>Daycare Center</h1>
+            <h2>Information System</h2>
+
+            <div class="line"></div>
+
+            <p>
+                Create an account to access the system
+                based on your role.
+            </p>
+
+        </div>
+
+        <div class="illustration">
+            <img src="b.png" alt="Daycare">
+        </div>
+
+        <div class="footer-text">
+            <i class="fa-solid fa-shield-heart"></i>
+            Your child's growth, our priority.
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <h1>Create Account</h1>
+
+        <p class="subtitle">
+            Select your role and fill in your information
+        </p>
+
+        <!-- ROLE SELECTION -->
+
+        <h2>Select Role</h2>
+
+        <div class="role-container">
+
+            <div class="role-card active">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h3>Administrator / Teacher</h3>
+
+                <p>
+                    Manage system, users and settings.
+                </p>
+
+            </div>
+
+            <div class="role-card"
+            onclick="parent()">
+
+                <i class="fa-solid fa-people-roof"></i>
+
+                <h3>Parent / Guardian</h3>
+
+                <p>
+                    View child information and reports.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ACCOUNT INFORMATION -->
+
+        <h2>Account Information</h2>
+
+        <form>
+
+            <div class="row">
+
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter full name">
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create password">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter email">
+                </div>
+
+                <div class="input-box">
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="Confirm password">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-box full">
+                    <label>Username</label>
+                    <input type="text" placeholder="Choose username">
+                </div>
+
+            </div>
+
+            <button type="submit">
+                <i class="fa-solid fa-user-plus"
+                onclick="create"></i>
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="#">Login here</a>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function parent(){
+    window.location.href="signupg.html";
+}
+</script>
+<script>
+function create(){
+    window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>

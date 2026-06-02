@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="dashboard-main.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">
+            <img src="l.png" alt="Daycare Logo">
+    </div>
+
+    <ul>
+        <li class="active">Dashboard</li>
+        <li onclick="enrollment()">Enrollment</li>
+        <li>Reports</li>
+
+        <li onclick="logout()">Logout</li>
+    </ul>
+</div>
+
+<div class="main-content">
+
+<header>
+    <h1>Good Day,</h1>
+</header>
+
+<div class="cards">
+
+    <div class="card green">
+        <h2>120</h2>
+        <p>Total Children</p>
+    </div>
+
+    <div class="card yellow">
+        <h2>110</h2>
+        <p>Eligible Children</p>
+    </div>
+
+    <div class="card blue">
+        <h2>4</h2>
+        <p>Total Classes</p>
+    </div>
+
+</div>
+
+<div class="content">
+    <h2>Dashboard Overview</h2>
+</div>
+
+</div>
+<script>
+function enrollment(){
+    window.location.href="dashboard-enrollment.html";
+}
+</script>
+
+<script>
+function logout(){
+    window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>

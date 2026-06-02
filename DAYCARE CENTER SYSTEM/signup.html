@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daycare Center - Sign Up</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <div class="branding">
+
+            <img src="l.png" alt="Logo" class="logo">
+
+            <h1>Daycare Center</h1>
+            <h3>Information System</h3>
+
+            <div class="line"></div>
+
+            <p>
+                Create an account to monitor your child's
+                enrollment status and performance reports.
+            </p>
+
+        </div>
+
+        <div class="illustration">
+            <img src="b.png" alt="Daycare">
+        </div>
+
+        <div class="footer-text">
+            <i class="fa-solid fa-shield-heart"></i>
+            Your child's growth, our priority.
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <div class="form-container">
+
+            <div class="header">
+
+                <div class="icon-circle">
+                    <i class="fa-solid fa-user-plus"></i>
+                </div>
+
+                <div>
+                    <h2>Create Account</h2>
+                    <p>Parent / Guardian Registration</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <form>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter full name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter email address">
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Contact Number</label>
+                        <input type="text" placeholder="Enter contact number">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Address</label>
+                        <input type="text" placeholder="Enter your address">
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Guardian Name</label>
+                        <input type="text" placeholder="Enter guardian name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" placeholder="Choose username">
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Create password">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" placeholder="Confirm password">
+                    </div>
+
+                </div>
+
+                <div class="note-box">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Only parents or guardians can create an account.
+                    Administrator approval is required.
+                </div>
+
+                <button type="button" class="register-btn" onclick="register()">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Register Account
+                </button>
+
+            </form>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function register(){
+    window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>

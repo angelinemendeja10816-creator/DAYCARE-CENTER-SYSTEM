@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Teacher Dashboard</title>
+<link rel="stylesheet" href="dashboard-enrollment.css">
+</head>
+<body>
+
+<div class="sidebar">
+<div class="logo">
+            <img src="l.png" alt="Daycare Logo">
+</div>
+<ul>
+<li onclick="main()">Dashboard</li>
+<li class="active">Enrollment</li>
+<li>Reports</li>
+
+<li onclick="logout()">Logout</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+<h2>Enrollment Details</h2>
+</header>
+
+<div class="form-container">
+
+<h3>Personal Information</h3>
+
+<div class="row">
+
+<div class="input-group">
+<label>First Name</label>
+<input type="text">
+</div>
+
+<div class="input-group">
+<label>Middle Name</label>
+<input type="text">
+</div>
+
+<div class="input-group">
+<label>Last Name</label>
+<input type="text">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-group">
+<label>Date of Birth</label>
+<input type="date">
+</div>
+
+<div class="input-group">
+<label>Gender</label>
+<select>
+<option>Male</option>
+<option>Female</option>
+</select>
+</div>
+
+</div>
+
+<div class="buttons">
+<button class="save">Approve Enrollment</button>
+<button class="reject">Reject Enrollment</button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function main(){
+    window.location.href="dashboard-main.html";
+}
+function logout(){
+    window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>
